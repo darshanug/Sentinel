@@ -1,0 +1,7 @@
+practice-files/
+practice-baseline.json
+*.baseline.json
+__pycache__/
+*.py[cod]
+*.log
+.venv/
